@@ -1,0 +1,97 @@
+<!--Савченко Максим-->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сила трения</title>
+    <link rel="stylesheet" href="styles.css" type="text/css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Сила трения</h1>
+            <div class="formula">F<sub>тр</sub> = μ × N</div>
+        </div>
+
+        <div class="theory">
+            <h3>Теория</h3>
+            <p>Сила трения возникает при контакте двух поверхностей и направлена против движения.</p>
+            <p>Формула: F<sub>тр</sub> = μ × N, где μ - коэффициент трения, N - сила реакции опоры.</p>
+            <p>Движение начинается, когда приложенная сила превышает максимальную силу трения покоя.</p>
+        </div>
+
+        <div class="main-content">
+            <div class="demo-container">
+                <div class="canvas-wrapper">
+                    <canvas id="canvas"></canvas>
+                    <div class="status" id="status">Покой</div>
+                </div>
+                <div class="demo-stats">
+                    <div class="stat-item">
+                        <div class="stat-label">Коэффициент трения</div>
+                        <div class="stat-value" id="displayMu">0.30</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Сила реакции</div>
+                        <div class="stat-value" id="displayN">100 Н</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Сила трения</div>
+                        <div class="stat-value" id="displayF">30 Н</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="control-group">
+                    <div class="control-label">
+                        <span class="control-name">Коэффициент трения (μ)</span>
+                        <span class="control-value" id="muValue">0.30</span>
+                    </div>
+                    <input type="range" id="muSlider" min="0" max="1" step="0.01" value="0.3">
+                    <div class="slider-labels">
+                        <span>0 (лёд)</span>
+                        <span>0.5</span>
+                        <span>1 (резина)</span>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <div class="control-label">
+                        <span class="control-name">Сила реакции (N)</span>
+                        <span class="control-value" id="nValue">100 Н</span>
+                    </div>
+                    <input type="range" id="nSlider" min="10" max="500" step="10" value="100">
+                    <div class="slider-labels">
+                        <span>10 Н</span>
+                        <span>250 Н</span>
+                        <span>500 Н</span>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <div class="control-label">
+                        <span class="control-name">Приложенная сила (F)</span>
+                        <span class="control-value" id="fValue">50 Н</span>
+                    </div>
+                    <input type="range" id="fSlider" min="0" max="300" step="5" value="50">
+                    <div class="slider-labels">
+                        <span>0 Н</span>
+                        <span>150 Н</span>
+                        <span>300 Н</span>
+                    </div>
+                </div>
+
+                <div class="buttons">
+                    <button class="btn-start" id="startBtn">Запуск</button>
+                    <button class="btn-pause" id="pauseBtn" disabled>Пауза</button>
+                    <button class="btn-reset" id="resetBtn">Сброс</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
